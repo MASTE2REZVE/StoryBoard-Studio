@@ -1,0 +1,85 @@
+{
+  "version": "2.0",
+  "assets": [
+    {
+      "id": "tariq_guard",
+      "name": "Tariq (Night Security Guard)",
+      "category": "Humans",
+      "series": "KomaShift Horror",
+      "used_in": "Short 01: Camera Four",
+      "description": "Face-locked Seinen horror rig with bent-elbow eating animation, choking terror pose, throat-clutch recovery, and waveform lip-sync. Voice: Fenrir."
+    },
+    {
+      "id": "wraith_4f",
+      "name": "4F Hallway Wraith",
+      "category": "Creatures",
+      "series": "KomaShift Horror",
+      "used_in": "Short 01: Camera Four",
+      "description": "Uncanny Ju-On / Ring shadow-corpse running at 9fps jerky stutter with matted hair, sunken wet pinprick eyes, CRT shatter breakout, and connected hunched throat-grab lunge."
+    },
+    {
+      "id": "security_booth_v14",
+      "name": "Security Booth Interior (v14)",
+      "category": "Environments",
+      "series": "KomaShift Horror",
+      "used_in": "Short 01: Camera Four",
+      "description": "Volumetric overhead fluorescent flicker, floating dust motes, corkboard, key rack, rain-streaked window, glowing CRT desk edge, walkie-talkie, logbook, and steaming coffee mug."
+    },
+    {
+      "id": "corridor_4f_v14",
+      "name": "4F Phantom Corridor (v14)",
+      "category": "Environments",
+      "series": "KomaShift Horror",
+      "used_in": "Short 01: Camera Four",
+      "description": "Exposed overhead utility pipes, wet floor puddles reflecting the red EXIT sign, drifting cold corridor mist, and flickering fluorescent cages."
+    },
+    {
+      "id": "steel_door_v14",
+      "name": "Riveted Steel Security Door (v14)",
+      "category": "Environments",
+      "series": "KomaShift Horror",
+      "used_in": "Short 01: Camera Four",
+      "description": "Riveted steel reinforcement plates, STAFF ONLY plaque, clipped wired-glass viewport, brass handle turn, and shifting under-door shadow silhouette."
+    },
+    {
+      "id": "storm_window_fx",
+      "name": "Curtained Storm Window & Lightning FX",
+      "category": "FX & Loops",
+      "series": "Universal",
+      "used_in": "Short 01: Camera Four",
+      "description": "Pleated fabric curtains with lightning rim-bleed, running glass raindrop rivulets, jagged lightning bolts, and slowly swaying dark branches."
+    },
+    {
+      "id": "crt_shatter_fx",
+      "name": "CRT Shatter & Electric Arc FX",
+      "category": "FX & Loops",
+      "series": "KomaShift Horror",
+      "used_in": "Short 01: Camera Four",
+      "description": "Radial spiderweb CRT glass cracks, translucent flying splinters, crackling cyan electrical arcs, and scanline glitch bursts."
+    },
+    {
+      "id": "walkie_talkie_prop",
+      "name": "Desk Walkie-Talkie & Steaming Mug",
+      "category": "Props",
+      "series": "KomaShift Horror",
+      "used_in": "Short 01: Camera Four",
+      "description": "Live blinking green RX LED synced to Marcus's radio calls, paired with a scuffed shift logbook and ceramic coffee mug with rising wispy steam."
+    },
+    {
+      "id": "crisp_chips_prop",
+      "name": "CRISP Chip Bag & 3D Rippled Chips",
+      "category": "Props",
+      "series": "KomaShift Horror",
+      "used_in": "Short 01: Camera Four",
+      "description": "Crinkled foil snack bag with dynamic footstep crush deformation, 3D-shaded rippled chips with drop shadows, and flying crumbs on impact."
+    },
+    {
+      "id": "edmond_dantes",
+      "name": "Edmond Dantes (Young Sailor)",
+      "category": "Humans",
+      "series": "Count of Monte Cristo",
+      "used_in": "Ep 01: The Betrayal (Part 1)",
+      "description": "Face-locked G-pen anime hero rig with Wardrobe Closet continuity across sailor jacket and Chateau d'If arcs. Voice: Alnilam."
+    }
+  ]
+}

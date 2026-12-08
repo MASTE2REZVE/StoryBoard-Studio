@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="StudioTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#121316</item>
+        <item name="android:statusBarColor">#121316</item>
+        <item name="android:navigationBarColor">#121316</item>
+        <item name="android:colorAccent">#D98A3C</item>
+        <item name="android:textColorPrimary">#F0EDE6</item>
+        <item name="android:textColorSecondary">#989690</item>
+    </style>
+</resources>

@@ -1,0 +1,36 @@
+{
+  "episode": "short01_camera_four",
+  "title": "Camera Four - Causal Logic Flowchart",
+  "nodes": [
+    {
+      "id": "cf_1",
+      "action": "Tariq eats CRISP chips & drinks coffee at the security desk",
+      "reason": "It is a quiet 2:40 AM graveyard shift and he is hungry and trying to stay awake"
+    },
+    {
+      "id": "cf_2",
+      "action": "Tariq leans in closely at Monitor 4 and calls out 'Who's up there?'",
+      "reason": "Marcus just reminded him the building only has 3 floors, yet dead CAM 04 snaps ON showing a 4th-floor hallway"
+    },
+    {
+      "id": "cf_3",
+      "action": "Tariq convinces himself he hallucinated the CRT attack",
+      "reason": "The ghost vanishes instantly with a static snap and CAM 04 is dead black (NO SIGNAL), so exhaustion makes him think he fell asleep"
+    },
+    {
+      "id": "cf_4",
+      "action": "Tariq walks to the window, yanks open the curtain, and returns to eating chips",
+      "reason": "6 frantic knocks startle him, but opening the curtain reveals only a tree branch in a loud thunderstorm, giving him false relief"
+    },
+    {
+      "id": "cf_5",
+      "action": "Tariq drops his chip bag on the floor and walks to open the steel door",
+      "reason": "3 slow human-like knocks hit the steel door; startled, he drops the bag and assumes Marcus came back for something he forgot"
+    },
+    {
+      "id": "cf_6",
+      "action": "Tariq freezes in horror and whips around toward the booth",
+      "reason": "The hallway outside is completely empty, yet he hears a loud chip-bag CRUNCH right behind him inside the room"
+    }
+  ]
+}
